@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<base href="https://www.w3schools.com/" target="_blank"/>
+	<style>
+    	a {
+        	margin: 4px; padding: 3px; border: 2px solid;
+    	    border-radius: 6px; /* bordes redondeados */
+
+		}
+    	button {
+        	margin: 10px;
+			padding: 8px 10px; /* Añadimos más espacio en el botón */
+        	border-radius: 5px; /* POnemos unos bordes redondeados */
+        	background: lightcyan; /* fondo claro */
+        	border: 1px solid #bbb; /* borde sutil */
+        	cursor: pointer; /* Importante un cursor */
+    	}/*cambiamos colores*/
+    	a:link {
+        	border-color: grey; background-color: blue; color: grey;
+    	}
+    	a:hover {
+        	border-color: lightyellow; background-color: blue; color: blue;
+			box-shadow: 0 2px 8px red; /* sombra al hacer hover */
+		}
+    	a:active {
+        	border-color: lightgreen; background-color: lightgreen; color: blue;
+    	}
+    	a:visited {
+        	color: bisque;
+    	}
+    	input:disabled {
+        	background-color: #dddddd;
+    	}
+    	input:enabled {
+        	background-color:aliceblue;
+    	}
+    	input:checked {
+        	width: 20px; height: 20px;
+    	}
+		input[type="text"]::placeholder {
+        color: #aaa; /* color de placeholder más suave */
+        font-style: italic; /* estilo cursiva */
+    }
+	</style>
+	<script>
+    	function habilitarDeshabilitar(){
+        	   element = document.querySelector("input[type='text']");
+        	   if (element.disabled) {
+            	element.removeAttribute("disabled");
+            	document.getElementsByTagName("button")[0].innerHTML = "Habilitar";
+        	   } else {
+            	element.setAttribute('disabled', '');
+            	document.getElementsByTagName("button")[0].innerHTML = "Deshabilitar";
+        	   }
+    	}
+	</script>
+</head>
+<body>
+	<input type="text" placeholder="Pon algo..." disabled/>
+	<input type="checkbox" name="checkbox">
+	<label for="checkbox">Selecionar</label>
+	<br/><br/>  
+	<nav>
+    	<a href="/html/">HTML</a> |
+    	<a href="/css/">CSS</a> |
+    	<a href="/js/">JavaScript</a> |
+    	<a href="/python/">Python</a>
+	</nav>
+	<button onclick="habilitarDeshabilitar()">Habilitar</button>
+</body>
+</html>
+
+

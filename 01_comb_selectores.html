@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+    <head>
+  	<style>
+/*Para todo <span> que esté dentro de un <p> (descendiente)*/
+p span {
+	   background-color:lightpink;/*cabiamos el color para que sea más suave*/
+}
+/*Para que haya unos cambios más suaves añadimos una transición*/
+span, div, b{
+	transition: background-color 0.5s, border 0.5s;
+	border: 1px dashed blue;
+}
+/*Aquí vamos a ir probando con las pseudoclases*/
+span:hover{
+	color:red;
+	/*Vamos a poner una pequeña animación al pasar el ratón*/
+	transform: scale(1.3);
+}
+/*Para todo <span> que sea hijo directo de un <div>*/
+div > span {
+	background-color: bisque;
+}
+/*Añadimos estilos a para los elementos strong para diferenciarlos*/
+strong{
+	background-color: lightcyan;
+}
+/*Para todo <b> que vaya inmediatamente después de un <span> (hermano adyacente)*/
+span + b {
+      	   margin: 6px;
+  	   background-color: burlywood;
+ 	}
+/*Para todo <div> que sea hermano posterior de un <p> dentro del mismo nivel*/	
+p ~ div {
+      	   border: 1px solid cadetblue;
+ 	}
+ 	</style>
+    </head>
+    <body>  
+	<div>
+    	   <p>Primer párrafo.</p> <p><span>Primera palabra</span> del segundo párrafo.</p>
+    	   <div>
+               <p>
+            	<span>Primera palabra</span>
+            	<b>remarcada</b> <strong>e importante</strong> 
+				dentro de un párrafo más interior</p>
+        	    <span>Sólo es una frase <b>suelta</b>.</span>
+    	   </div>
+	</div>		 
+    </body>
+</html
